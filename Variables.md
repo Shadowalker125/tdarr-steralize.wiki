@@ -1,0 +1,1 @@
+All listed variables can be added to your tdarr library to modify the behavior of the flow.
